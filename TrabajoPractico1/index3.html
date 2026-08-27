@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulario de registro</title>
+    <style>
+        label.campo {
+            display: inline-block;
+            width: 130px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <body>
+
+        <h1>Formulario de registro</h1>
+
+        <form action="https://formspree.io/f/xgaewgdk" method="POST">
+
+            <p>
+                <label class="campo" for="nombre">Nombre:</label>
+                <input type="text" id="nombre" name="nombre" maxlength="50">
+            </p>
+
+            <p>
+                <label class="campo" for="apellidos">Apellidos:</label>
+                <input type="text" id="apellidos" name="apellidos" maxlength="50">
+            </p>
+
+            <p>
+                <span style="display:inline-block; width:130px;">Sexo:</span>
+
+                <input type="radio" id="hombre" name="sexo" value="hombre">
+                <label for="hombre">Hombre</label>
+
+                <input type="radio" id="mujer" name="sexo" value="mujer">
+                <label for="mujer">Mujer</label>
+            </p>
+
+            <p>
+                <label class="campo" for="correo">Correo electrónico:</label>
+                <input type="email" id="correo" name="correo">
+            </p>
+
+            <p>
+                <label class="campo" for="poblacion">Población:</label>
+                <select id="poblacion" name="poblacion">
+                    <option value="buenos_aires">Buenos Aires</option>
+                    <option value="cordoba">Cordoba</option>
+                    <option value="rosario">Rosario</option>
+                    <option value="mendoza">Mendoza</option>
+                </select>
+            </p>
+
+            <p>
+                <label class="campo" for="descripcion" style="vertical-align: top;">Descripción:</label>
+                <textarea id="descripcion" name="descripcion" rows="6" cols="50"></textarea>
+            </p>
+
+            <p>
+                <input type="checkbox" id="novedades" name="novedades" value="si" checked>
+                <label for="novedades">
+                    Deseo recibir información sobre novedades y ofertas
+                </label>
+            </p>
+
+            <p>
+                <input type="checkbox" id="condiciones" name="condiciones" value="si">
+                <label for="condiciones">
+                    Declaro haber leído y aceptar las condiciones generales del programa
+                    y la normativa sobre protección de datos
+                </label>
+            </p>
+
+            <p>
+                <input type="submit" value="Enviar">
+            </p>
+
+        </form>
+    </body>
+    <footer>
+        <hr>
+
+        <a href="index.html">Curriculum Vitae</a>
+        <br>
+
+        <a href="index1.html">Pilares de la Web</a>
+        <br>
+
+        <a href="index2.html">Formulario Bien Piola</a>
+    </footer>
+
+</html>
